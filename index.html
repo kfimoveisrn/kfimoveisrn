@@ -41,14 +41,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .nav-cta:hover{border-color:var(--gold);background:rgba(201,168,76,.08)}
 
 /* HERO */
-#hero{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:4rem;padding:7rem 4rem 5rem;position:relative;overflow:hidden}
-.hero-text{position:relative;z-index:1}
-.hero-photo{position:relative;z-index:1;justify-self:end;width:min(100%,400px)}
-.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border:1px solid rgba(201,168,76,.55);box-shadow:0 30px 70px rgba(0,0,0,.55)}
-.hero-photo::before{content:'';position:absolute;top:-1.1rem;left:-1.1rem;width:62%;height:62%;border:1px solid rgba(201,168,76,.45);pointer-events:none}
-.hero-badge{position:absolute;left:-1.6rem;bottom:2rem;background:rgba(10,10,10,.88);border:1px solid rgba(201,168,76,.45);padding:.8rem 1.1rem;backdrop-filter:blur(6px)}
-.hero-badge b{display:block;font-family:var(--serif);color:var(--gold);font-size:1rem;font-weight:600}
-.hero-badge span{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+#hero{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;padding:7rem 4rem 6rem;position:relative;overflow:hidden}
+.hero-text{position:relative;z-index:1;max-width:640px}
+.hero-logo{width:150px;height:auto;display:block;margin-bottom:2rem;opacity:.95}
 .hero-bg{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;transform:scale(1.03);transition:transform 7s ease-out}
 .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.72) 42%,rgba(10,10,10,.25) 75%,rgba(10,10,10,.35) 100%),linear-gradient(to bottom,rgba(10,10,10,.35) 0%,rgba(10,10,10,0) 30%,rgba(10,10,10,0) 70%,var(--black) 100%)}
 #hero:hover .hero-bg{transform:scale(1)}
@@ -182,9 +177,8 @@ footer a{color:var(--gold);text-decoration:none}
   .portfolio-empty .btn-primary{justify-self:start}
   footer{flex-direction:column;text-align:center;padding:2rem 1.5rem}
   .sobre-img-wrap::after{right:-.8rem;bottom:-.8rem}
-  #hero{grid-template-columns:1fr;gap:2.4rem;padding:6.5rem 1.5rem 4rem}
-  .hero-photo{justify-self:start;width:min(72%,300px);order:-1;margin-left:1.1rem}
-  .hero-badge{left:auto;right:-1.2rem;bottom:1.2rem}
+  #hero{padding:6.5rem 1.5rem 4rem}
+  .hero-logo{width:120px;margin-bottom:1.5rem}
   .hero-bg::after{background:linear-gradient(to bottom,rgba(10,10,10,.55) 0%,rgba(10,10,10,.78) 45%,var(--black) 100%)}
 }
 @media(max-width:600px){
@@ -217,6 +211,7 @@ footer a{color:var(--gold);text-decoration:none}
 <section id="hero">
   <div class="hero-bg" id="heroBg"></div>
   <div class="hero-text">
+    <img class="hero-logo" src="img/logo-kf.png" alt="Kleber Fernandes Imóveis &amp; Investimentos" width="856" height="522"/>
     <div class="hero-eyebrow">Consultor Imobiliário · Advogado · Natal/RN</div>
     <h1 class="hero-name">Kleber<br><span>Fernandes</span></h1>
     <p class="hero-sub">Sou advogado, administrador e consultor imobiliário em Natal. Ajudo empreendedores, empresários e investidores a construir patrimônio com imóveis, com segurança jurídica e olhar de negócio em cada etapa.</p>
@@ -224,10 +219,6 @@ footer a{color:var(--gold);text-decoration:none}
       <a href="#contato" class="btn-primary">Falar comigo</a>
       <a href="#portfolio" class="btn-ghost">Ver portfólio</a>
     </div>
-  </div>
-  <div class="hero-photo">
-    <img id="heroFoto" src="img/kleber.jpg" alt="Kleber Fernandes, consultor imobiliário e advogado em Natal/RN" width="900" height="1200"/>
-    <div class="hero-badge"><b>CRECI 9472 RN</b><span>Advogado · Natal/RN</span></div>
   </div>
   <div class="social-float" id="socialFloat"></div>
 </section>
@@ -342,7 +333,7 @@ var CONFIG = {
   creci: "9472 RN",
 
   // Fotos: cole o "link direto" do ImgBB (começa com https://i.ibb.co/).
-  fotoSobre: "",    // foto vertical da seção Sobre (sem ela, aparece o monograma KF)
+  fotoSobre: "img/kleber.jpg",    // foto vertical da seção Sobre (sem ela, aparece o monograma KF)
   fotoHero: "img/hero-morro-do-careca.jpg"
 };
 
