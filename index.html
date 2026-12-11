@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Kleber Fernandes | Negócios Imobiliários em Natal/RN</title>
+<title>Kleber Fernandes | Imóveis &amp; Investimentos em Natal/RN</title>
 <meta name="description" content="Consultoria imobiliária estratégica em Natal/RN para empreendedores, empresários e investidores. Visão jurídica e patrimonial, curadoria de oportunidades e acesso privilegiado. CRECI 9472 RN."/>
-<meta property="og:title" content="Kleber Fernandes | Negócios Imobiliários"/>
+<meta property="og:title" content="Kleber Fernandes | Imóveis &amp; Investimentos"/>
 <meta property="og:description" content="Consultoria imobiliária estratégica para quem quer construir patrimônio com imóveis em Natal/RN."/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://kfimoveisrn.com/"/>
@@ -31,6 +31,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .nav-brand{display:flex;align-items:center;gap:.9rem;text-decoration:none}
 .monogram{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:var(--card);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:var(--serif);font-weight:700;font-size:1rem;letter-spacing:.02em;overflow:hidden;flex-shrink:0}
 .monogram img{width:100%;height:100%;object-fit:cover}
+.nav-logo{height:40px;width:auto;display:block}
+.sobre-monogram img{width:78%;height:auto}
 .nav-name{font-family:var(--serif);font-size:.95rem;color:var(--gold);letter-spacing:.06em}
 .nav-links{display:flex;gap:2rem;list-style:none}
 .nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--white);text-decoration:none;opacity:.65;transition:opacity .2s,color .2s}
@@ -39,21 +41,28 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .nav-cta:hover{border-color:var(--gold);background:rgba(201,168,76,.08)}
 
 /* HERO */
-#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4rem 6rem;position:relative;overflow:hidden}
+#hero{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:4rem;padding:7rem 4rem 5rem;position:relative;overflow:hidden}
+.hero-text{position:relative;z-index:1}
+.hero-photo{position:relative;z-index:1;justify-self:end;width:min(100%,400px)}
+.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border:1px solid rgba(201,168,76,.55);box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.hero-photo::before{content:'';position:absolute;top:-1.1rem;left:-1.1rem;width:62%;height:62%;border:1px solid rgba(201,168,76,.45);pointer-events:none}
+.hero-badge{position:absolute;left:-1.6rem;bottom:2rem;background:rgba(10,10,10,.88);border:1px solid rgba(201,168,76,.45);padding:.8rem 1.1rem;backdrop-filter:blur(6px)}
+.hero-badge b{display:block;font-family:var(--serif);color:var(--gold);font-size:1rem;font-weight:600}
+.hero-badge span{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .hero-bg{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;transform:scale(1.03);transition:transform 7s ease-out}
-.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,10,.3) 0%,rgba(10,10,10,.82) 65%,var(--black) 100%)}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.72) 42%,rgba(10,10,10,.25) 75%,rgba(10,10,10,.35) 100%),linear-gradient(to bottom,rgba(10,10,10,.35) 0%,rgba(10,10,10,0) 30%,rgba(10,10,10,0) 70%,var(--black) 100%)}
 #hero:hover .hero-bg{transform:scale(1)}
 .hero-eyebrow{font-size:.7rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:flex;align-items:center;gap:.9rem;position:relative;z-index:1}
 .hero-eyebrow::before{content:'';width:36px;height:1px;background:var(--gold)}
-.hero-name{font-family:var(--serif);font-size:clamp(3.2rem,8vw,7rem);font-weight:700;line-height:1;letter-spacing:-.02em;position:relative;z-index:1}
+.hero-name{font-family:var(--serif);font-size:clamp(3rem,6.6vw,6rem);font-weight:700;line-height:1;letter-spacing:-.02em;position:relative;z-index:1}
 .hero-name span{color:var(--gold);font-style:italic}
-.hero-sub{margin-top:1.4rem;font-size:1rem;color:rgba(245,242,237,.68);max-width:480px;line-height:1.75;position:relative;z-index:1}
+.hero-sub{margin-top:1.4rem;font-size:1.05rem;color:rgba(245,242,237,.8);max-width:520px;line-height:1.75;position:relative;z-index:1}
 .hero-ctas{display:flex;gap:1rem;margin-top:2.2rem;position:relative;z-index:1}
 .btn-primary{padding:.82rem 2.2rem;background:var(--gold);color:var(--black);font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .2s,transform .2s;display:inline-block;border:none;cursor:pointer;font-family:var(--sans);text-align:center}
 .btn-primary:hover{background:var(--gold-lt);transform:translateY(-2px)}
 .btn-ghost{padding:.82rem 2.2rem;border:1px solid rgba(201,168,76,.5);color:var(--gold);font-size:.76rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:border-color .2s,background .2s;display:inline-block;text-align:center}
 .btn-ghost:hover{border-color:var(--gold);background:rgba(201,168,76,.07)}
-.social-float{position:absolute;right:3.5rem;bottom:6rem;display:flex;flex-direction:column;gap:1.1rem;align-items:center;z-index:10}
+.social-float{position:absolute;right:1.3rem;bottom:6rem;display:flex;flex-direction:column;gap:1.1rem;align-items:center;z-index:10}
 .social-float a{width:40px;height:40px;border:1px solid rgba(201,168,76,.3);display:flex;align-items:center;justify-content:center;color:var(--gold);text-decoration:none;transition:border-color .2s,background .2s}
 .social-float a:hover{border-color:var(--gold);background:rgba(201,168,76,.1)}
 .social-float::after{content:'';display:block;width:1px;height:55px;background:linear-gradient(to bottom,var(--gold),transparent)}
@@ -173,6 +182,10 @@ footer a{color:var(--gold);text-decoration:none}
   .portfolio-empty .btn-primary{justify-self:start}
   footer{flex-direction:column;text-align:center;padding:2rem 1.5rem}
   .sobre-img-wrap::after{right:-.8rem;bottom:-.8rem}
+  #hero{grid-template-columns:1fr;gap:2.4rem;padding:6.5rem 1.5rem 4rem}
+  .hero-photo{justify-self:start;width:min(72%,300px);order:-1;margin-left:1.1rem}
+  .hero-badge{left:auto;right:-1.2rem;bottom:1.2rem}
+  .hero-bg::after{background:linear-gradient(to bottom,rgba(10,10,10,.55) 0%,rgba(10,10,10,.78) 45%,var(--black) 100%)}
 }
 @media(max-width:600px){
   .hero-ctas{flex-direction:column}
@@ -187,7 +200,7 @@ footer a{color:var(--gold);text-decoration:none}
 <!-- NAV -->
 <nav>
   <a class="nav-brand" href="#hero">
-    <div class="monogram" id="navMonogram">KF</div>
+    <img class="nav-logo" src="img/logo-kf-marca.png" alt="KF Kleber Fernandes Imóveis &amp; Investimentos" width="42" height="40"/>
     <span class="nav-name">Kleber Fernandes</span>
   </a>
   <ul class="nav-links">
@@ -203,12 +216,18 @@ footer a{color:var(--gold);text-decoration:none}
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg" id="heroBg"></div>
-  <div class="hero-eyebrow">Consultor Imobiliário · Advogado · Natal/RN</div>
-  <h1 class="hero-name">Kleber<br><span>Fernandes</span></h1>
-  <p class="hero-sub">Consultoria imobiliária estratégica para empreendedores, empresários e investidores que buscam construir e alavancar patrimônio com solidez e rentabilidade.</p>
-  <div class="hero-ctas">
-    <a href="#portfolio" class="btn-primary">Ver portfólio</a>
-    <a href="#contato" class="btn-ghost">Falar comigo</a>
+  <div class="hero-text">
+    <div class="hero-eyebrow">Consultor Imobiliário · Advogado · Natal/RN</div>
+    <h1 class="hero-name">Kleber<br><span>Fernandes</span></h1>
+    <p class="hero-sub">Sou advogado, administrador e consultor imobiliário em Natal. Ajudo empreendedores, empresários e investidores a construir patrimônio com imóveis, com segurança jurídica e olhar de negócio em cada etapa.</p>
+    <div class="hero-ctas">
+      <a href="#contato" class="btn-primary">Falar comigo</a>
+      <a href="#portfolio" class="btn-ghost">Ver portfólio</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img id="heroFoto" src="img/kleber.jpg" alt="Kleber Fernandes, consultor imobiliário e advogado em Natal/RN" width="900" height="1200"/>
+    <div class="hero-badge"><b>CRECI 9472 RN</b><span>Advogado · Natal/RN</span></div>
   </div>
   <div class="social-float" id="socialFloat"></div>
 </section>
@@ -299,7 +318,7 @@ footer a{color:var(--gold);text-decoration:none}
 </section>
 
 <footer>
-  <p>© <span id="ano">2026</span> Kleber Fernandes · Negócios Imobiliários · CRECI 9472 RN</p>
+  <p>© <span id="ano">2026</span> Kleber Fernandes · Imóveis &amp; Investimentos · CRECI 9472 RN</p>
   <p>Natal, Rio Grande do Norte</p>
 </footer>
 
@@ -323,9 +342,8 @@ var CONFIG = {
   creci: "9472 RN",
 
   // Fotos: cole o "link direto" do ImgBB (começa com https://i.ibb.co/).
-  fotoPerfil: "",   // aparece no menu, no lugar do "KF"
   fotoSobre: "",    // foto vertical da seção Sobre (sem ela, aparece o monograma KF)
-  fotoHero: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80"
+  fotoHero: "img/hero-morro-do-careca.jpg"
 };
 
 /* Imóveis do portfólio. Copie um bloco { ... }, preencha e separe com vírgula.
@@ -374,16 +392,13 @@ var IMOVEIS = [
   // Hero
   document.getElementById('heroBg').style.backgroundImage = "url('" + CONFIG.fotoHero + "')";
 
-  // Foto do menu
-  if (CONFIG.fotoPerfil) {
-    document.getElementById('navMonogram').innerHTML = '<img src="' + esc(CONFIG.fotoPerfil) + '" alt="Kleber Fernandes"/>';
-  }
+
 
   // Foto da seção Sobre
   var sobre = document.getElementById('sobreImgWrap');
   sobre.innerHTML = CONFIG.fotoSobre
     ? '<img src="' + esc(CONFIG.fotoSobre) + '" alt="Kleber Fernandes, consultor imobiliário em Natal/RN" loading="lazy"/>'
-    : '<div class="sobre-monogram"><div class="mg">KF</div><div class="mg-sub">Negócios Imobiliários<br>CRECI ' + esc(CONFIG.creci) + '</div></div>';
+    : '<div class="sobre-monogram"><img src="img/logo-kf.png" alt="Kleber Fernandes Imóveis &amp; Investimentos" loading="lazy"/><div class="mg-sub">CRECI ' + esc(CONFIG.creci) + '</div></div>';
 
   // Ícones laterais do hero
   var social = '';
